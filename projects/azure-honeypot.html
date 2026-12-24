@@ -13,9 +13,10 @@
 
 <header class="site">
   <div class="wrap">
-    <div class="brand"><img class="brand-icon" src="../logo.svg" alt="" />cyber<span>mar8</span></div>
-    <nav class="site-nav">
-      <a href="../index.html">Home</a>
+    <a class="brand" href="../index.html"><img class="brand-icon" src="../logo.svg" alt="" />cyber<b>mar8</b></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../index.html#featured">Work</a>
+      <a href="#contact">Contact</a>
       <a href="https://github.com/ZOrroryan/Azure-Honeypot-SIEM-Lab" target="_blank" rel="noopener">GitHub ↗</a>
     </nav>
   </div>
@@ -23,7 +24,7 @@
 
 <section class="detail-hero">
   <div class="wrap">
-    <a class="back" href="../index.html#featured">← Featured projects</a>
+    <a class="back" href="../index.html#featured">Featured projects</a>
     <h1>Azure Honeypot / Sentinel SIEM Lab</h1>
     <p class="summary">
       An intentionally exposed Windows 10 VM in Azure, used to capture real internet-borne brute-force
@@ -35,7 +36,7 @@
       <span class="tag accent">KQL</span><span class="tag accent">Log Analytics</span><span class="tag accent">GeoIP</span>
     </div>
     <div class="meta-links">
-      <a href="https://github.com/ZOrroryan/Azure-Honeypot-SIEM-Lab" target="_blank" rel="noopener">Full repo &amp; docs →</a>
+      <a class="btn primary" href="https://github.com/ZOrroryan/Azure-Honeypot-SIEM-Lab" target="_blank" rel="noopener">Full repo &amp; docs ↗</a>
     </div>
   </div>
 </section>
@@ -58,7 +59,7 @@
 
     <section>
       <h2>What the data showed</h2>
-      <p>Querying <code style="font-family: var(--mono); color: var(--accent-2);">SecurityEvent | where EventID == '4625'</code> (Windows' failed-logon event) surfaced brute-force RDP attempts from across the open internet within hours of the VM going live. The GeoIP-enriched workbook mapped them by volume:</p>
+      <p>Querying <code>SecurityEvent | where EventID == '4625'</code> (Windows' failed-logon event) surfaced brute-force RDP attempts from across the open internet within hours of the VM going live. The GeoIP-enriched workbook mapped them by volume:</p>
       <table class="stat-table">
         <tr><th>Origin</th><th>Attempts</th></tr>
         <tr><td>Jordanów, Poland</td><td>20,700</td></tr>
@@ -73,36 +74,39 @@
       <h2>Screenshots</h2>
       <div class="shot-grid">
         <div class="shot">
-          <img src="../images/azure-honeypot/event-logs.png" alt="Windows Security Event Viewer showing failed RDP logon attempts" />
+          <a href="../images/azure-honeypot/event-logs.png"><img src="../images/azure-honeypot/event-logs.png" alt="Windows Security Event Viewer showing failed RDP logon attempts" loading="lazy" /></a>
           <div class="cap">Windows Security Event Log — failed RDP logon attempts.</div>
         </div>
         <div class="shot">
-          <img src="../images/azure-honeypot/nsg-rules.png" alt="Azure Network Security Group allow-all inbound rules" />
+          <a href="../images/azure-honeypot/nsg-rules.png"><img src="../images/azure-honeypot/nsg-rules.png" alt="Azure Network Security Group allow-all inbound rules" loading="lazy" /></a>
           <div class="cap">The NSG's intentionally permissive inbound rules.</div>
         </div>
         <div class="shot">
-          <img src="../images/azure-honeypot/kql-query.png" alt="KQL query against SecurityEvent for EventID 4625" />
+          <a href="../images/azure-honeypot/kql-query.png"><img src="../images/azure-honeypot/kql-query.png" alt="KQL query against SecurityEvent for EventID 4625" loading="lazy" /></a>
           <div class="cap">Querying SecurityEvent for EventID 4625 (failed logon) in Sentinel Logs.</div>
         </div>
         <div class="shot">
-          <img src="../images/azure-honeypot/geoip-query.png" alt="GeoIP-enriched query results" />
+          <a href="../images/azure-honeypot/geoip-query.png"><img src="../images/azure-honeypot/geoip-query.png" alt="GeoIP-enriched query results" loading="lazy" /></a>
           <div class="cap">GeoIP-enriched results — attacker IPs resolved to locations.</div>
         </div>
         <div class="shot">
-          <img src="../images/azure-honeypot/attack-map.png" alt="Sentinel workbook attack map" />
+          <a href="../images/azure-honeypot/attack-map.png"><img src="../images/azure-honeypot/attack-map.png" alt="Sentinel workbook attack map" loading="lazy" /></a>
           <div class="cap">The Sentinel workbook's geographic attack map.</div>
         </div>
       </div>
     </section>
 
+    <div class="next"><a href="../index.html#featured">All featured projects</a><a href="just-salah.html">Next: Just Salah</a></div>
   </div>
 </div>
 
-<footer class="site">
+<footer class="site" id="contact">
   <div class="wrap">
-    <div><a href="../index.html">← Back to cybermar8.com</a></div>
+    <h2>Contact</h2>
     <div class="links">
       <a href="https://github.com/ZOrroryan" target="_blank" rel="noopener">github.com/ZOrroryan ↗</a>
+      <a href="https://www.linkedin.com/in/omar-ryan-64547a224/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="mailto:omarryan15@gmail.com">omarryan15@gmail.com</a>
     </div>
   </div>
 </footer>

@@ -13,9 +13,10 @@
 
 <header class="site">
   <div class="wrap">
-    <div class="brand"><img class="brand-icon" src="../logo.svg" alt="" />cyber<span>mar8</span></div>
-    <nav class="site-nav">
-      <a href="../index.html">Home</a>
+    <a class="brand" href="../index.html"><img class="brand-icon" src="../logo.svg" alt="" />cyber<b>mar8</b></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../index.html#featured">Work</a>
+      <a href="#contact">Contact</a>
       <a href="https://github.com/ZOrroryan/aim-trainer" target="_blank" rel="noopener">GitHub ↗</a>
     </nav>
   </div>
@@ -23,7 +24,7 @@
 
 <section class="detail-hero">
   <div class="wrap">
-    <a class="back" href="../index.html#featured">← Featured projects</a>
+    <a class="back" href="../index.html#featured">Featured projects</a>
     <h1>RamoAim</h1>
     <p class="summary">
       A full-stack aim-training web game — 100 free levels, Endless mode, and ranked 1v1 — built on
@@ -36,8 +37,8 @@
       <span class="tag accent">Stripe</span><span class="tag accent">Electron</span>
     </div>
     <div class="meta-links">
-      <a href="https://ram-aim.cybermar8.com" target="_blank" rel="noopener">Live demo →</a>
-      <a href="https://github.com/ZOrroryan/aim-trainer" target="_blank" rel="noopener">Full repo &amp; docs →</a>
+      <a class="btn primary" href="https://ram-aim.cybermar8.com" target="_blank" rel="noopener">Live demo ↗</a>
+      <a class="btn" href="https://github.com/ZOrroryan/aim-trainer" target="_blank" rel="noopener">Full repo &amp; docs ↗</a>
     </div>
   </div>
 </section>
@@ -52,12 +53,12 @@
   → Netlify Blobs (accounts, sessions, ranked matches, rate limits — no external DB)
   → Stripe Checkout (one-time Pro-pass tiers)
   → Resend API (2FA codes, email verification)</div>
-      <p style="margin-top:16px;">Only two runtime dependencies power the entire backend: <code style="font-family: var(--mono); color: var(--accent-2);">stripe</code> and <code style="font-family: var(--mono); color: var(--accent-2);">@netlify/blobs</code>. A separate Electron wrapper packages the same live site as a Windows desktop app with auto-update.</p>
+      <p style="margin-top:16px;">Only two runtime dependencies power the entire backend: <code>stripe</code> and <code>@netlify/blobs</code>. A separate Electron wrapper packages the same live site as a Windows desktop app with auto-update.</p>
     </section>
 
     <section>
       <h2>Authentication &amp; 2FA</h2>
-      <p>No auth library — scrypt password hashing with a random salt, and HMAC-SHA256-signed opaque session-id cookies (HttpOnly, Secure, SameSite=Lax) backed by a server-side, revocable session store in Netlify Blobs, all on Node's built-in <code style="font-family: var(--mono); color: var(--accent-2);">crypto</code> module.</p>
+      <p>No auth library — scrypt password hashing with a random salt, and HMAC-SHA256-signed opaque session-id cookies (HttpOnly, Secure, SameSite=Lax) backed by a server-side, revocable session store in Netlify Blobs, all on Node's built-in <code>crypto</code> module.</p>
       <p>2FA is optional and email-based: verifying an email enables it, and login then emails a 6-digit code instead of issuing a session directly — hashed, single-use, 10-minute expiry, capped at 5 attempts. Disabling 2FA requires re-entering the password.</p>
       <p>Documented hardening: rate-limited constant-time login (a dummy hash comparison runs even for usernames that don't exist, to prevent enumeration), every function checks the requester owns the resource it's acting on, and score submissions are server-side validated against hits/shots/time/level consistency.</p>
     </section>
@@ -71,28 +72,31 @@
       <h2>Screenshots</h2>
       <div class="shot-grid">
         <div class="shot">
-          <img src="../images/ramoaim/landing.png" alt="RamoAim landing page" />
+          <a href="../images/ramoaim/landing.png"><img src="../images/ramoaim/landing.png" alt="RamoAim landing page" loading="lazy" /></a>
           <div class="cap">The landing page — live stats, zero clutter.</div>
         </div>
         <div class="shot">
-          <img src="../images/ramoaim/gameplay.png" alt="RamoAim gameplay HUD" />
+          <a href="../images/ramoaim/gameplay.png"><img src="../images/ramoaim/gameplay.png" alt="RamoAim gameplay HUD" loading="lazy" /></a>
           <div class="cap">In-run HUD: level, score, accuracy, hits, time.</div>
         </div>
         <div class="shot">
-          <img src="../images/ramoaim/shop.png" alt="RamoAim cosmetic item shop" />
+          <a href="../images/ramoaim/shop.png"><img src="../images/ramoaim/shop.png" alt="RamoAim cosmetic item shop" loading="lazy" /></a>
           <div class="cap">The cosmetic-only item shop.</div>
         </div>
       </div>
     </section>
 
+    <div class="next"><a href="../index.html#featured">All featured projects</a><a href="ilmquest.html">Next: IlmQuest</a></div>
   </div>
 </div>
 
-<footer class="site">
+<footer class="site" id="contact">
   <div class="wrap">
-    <div><a href="../index.html">← Back to cybermar8.com</a></div>
+    <h2>Contact</h2>
     <div class="links">
       <a href="https://github.com/ZOrroryan" target="_blank" rel="noopener">github.com/ZOrroryan ↗</a>
+      <a href="https://www.linkedin.com/in/omar-ryan-64547a224/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="mailto:omarryan15@gmail.com">omarryan15@gmail.com</a>
     </div>
   </div>
 </footer>

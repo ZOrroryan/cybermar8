@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Just Salah — Omar Ryan</title>
+<meta name="description" content="Just Salah: a free prayer app for iPhone and Android with no ads, no accounts and no tracking. How it is built and tested." />
+<link rel="icon" href="../logo.svg" type="image/svg+xml" />
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<link rel="stylesheet" href="../styles.css" />
+</head>
+<body class="salah-page">
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="brand-icon" src="../logo.svg" alt="" />cyber<b>mar8</b></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../index.html#featured">Work</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/ZOrroryan" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+
+<section class="detail-hero">
+  <div class="wrap">
+    <div class="text">
+      <a class="back" href="../index.html#featured">Featured projects</a>
+      <img class="app-icon" src="../images/just-salah/icon.svg" alt="" />
+      <h1>Just Salah</h1>
+      <p class="summary">
+        A free prayer app for iPhone and Android. It shows the five daily prayer times, points to the
+        Qibla and plays the athan. No ads, no accounts, no tracking.
+      </p>
+      <div class="tags">
+        <span class="tag">Flutter / Dart</span><span class="tag">iOS and Android</span>
+        <span class="tag">Privacy by design</span><span class="tag">GitHub Actions</span><span class="tag">Six languages</span>
+      </div>
+      <div class="meta-links">
+        <a class="btn primary" href="https://prayer.cybermar8.com" target="_blank" rel="noopener">App website ↗</a>
+        <a class="btn" href="https://prayer.cybermar8.com/privacy/" target="_blank" rel="noopener">Privacy policy ↗</a>
+      </div>
+    </div>
+    <div class="phones">
+      <img src="../images/just-salah/tiles.webp" alt="Home screen in pink, with a tile for each prayer" />
+      <img src="../images/just-salah/compass-arches.webp" alt="Qibla compass showing the Kaaba through green arches" />
+    </div>
+  </div>
+</section>
+
+<div class="detail-body">
+  <div class="wrap">
+
+    <section>
+      <div class="note">
+        <strong>In testing.</strong> Just Salah is not in the App Store or on Google Play yet.
+        The code is in a private repository.
+      </div>
+    </section>
+
+    <section>
+      <h2>Private by design</h2>
+      <p>The safest data is data the app never collects, so there is no server, no account system, no analytics and no advertising code. Prayer times and the Qibla direction are worked out on the phone.</p>
+      <div class="specs">
+        <div class="spec"><div class="k">Location</div><div class="v">Read only while the app is open. Android's background location permission is removed from the build.</div></div>
+        <div class="spec"><div class="k">What is saved</div><div class="v">The place, rounded to about 1 km (about 10 m around Makkah, where direction needs it), and settings. Both stay on the phone.</div></div>
+        <div class="spec"><div class="k">What leaves the phone</div><div class="v">Place lookups go to Apple's or Google's map service. Donations go through their stores.</div></div>
+        <div class="spec"><div class="k">Saying no</div><div class="v">Every permission can be refused. A typed city replaces location.</div></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Architecture</h2>
+      <div class="flow">Phone location or a typed city
+  → Prayer time calculation (23 methods, standard or Hanafi Asr)
+  → Reminder planner (up to 60 reminders queued ahead)
+  → Local notifications with the athan, a plain alert, or nothing</div>
+      <p style="margin-top:20px;">iPhone holds at most 64 pending notifications for an app. The planner stays under that limit and asks people to open the app before their reminders run out.</p>
+    </section>
+
+    <section>
+      <h2>Finding the Qibla</h2>
+      <p>The compass uses the great-circle direction to the Kaaba. A phone's compass points to magnetic north, so the app corrects the reading with the World Magnetic Model 2025.</p>
+      <p>Hold the phone flat and turn. When it faces the Qibla, the screen turns green and the phone vibrates. On a phone without a compass, a dial turned by hand takes over.</p>
+    </section>
+
+    <section>
+      <h2>Testing and builds</h2>
+      <p>More than 440 automated tests cover prayer times, the compass, reminders, donations, accessibility and every home layout. GitHub Actions runs them on each change and builds the Android app. iPhone builds run on GitHub's Macs.</p>
+    </section>
+
+    <section>
+      <h2>Made to be yours</h2>
+      <p>Nine looks, five home screen layouts and six compass styles, and each works with the others. The app is in English, Arabic, Urdu, Indonesian, Turkish and French, with right-to-left layouts for Arabic and Urdu.</p>
+    </section>
+
+    <section>
+      <h2>Screenshots</h2>
+      <div class="shot-grid phones-grid">
+        <div class="shot">
+          <img src="../images/just-salah/horizon.webp" alt="Just Salah, Horizon layout" loading="lazy" />
+          <div class="cap">Horizon layout: the sun moves along the day behind the next prayer.</div>
+        </div>
+        <div class="shot">
+          <img src="../images/just-salah/clock.webp" alt="Just Salah, Clock layout" loading="lazy" />
+          <div class="cap">Clock layout: the day drawn as a ring.</div>
+        </div>
+        <div class="shot">
+          <img src="../images/just-salah/path.webp" alt="Just Salah, Path layout" loading="lazy" />
+          <div class="cap">Path layout: one stop for each prayer.</div>
+        </div>
+        <div class="shot">
+          <img src="../images/just-salah/home-night.webp" alt="Just Salah, Home after dark, in the iPhone simulator. It says when notifications are off" loading="lazy" />
+          <div class="cap">Home after dark, in the iPhone simulator. It says when notifications are off.</div>
+        </div>
+        <div class="shot">
+          <img src="../images/just-salah/compass-horizon.webp" alt="Just Salah, Turning toward the Kaaba, with the Horizon compass" loading="lazy" />
+          <div class="cap">Turning toward the Kaaba, with the Horizon compass.</div>
+        </div>
+        <div class="shot">
+          <img src="../images/just-salah/compass-mosaic.webp" alt="Just Salah, The Mosaic compass" loading="lazy" />
+          <div class="cap">The Mosaic compass.</div>
+        </div>
+        <div class="shot">
+          <img src="../images/just-salah/compass-needle.webp" alt="Just Salah, The Needle compass" loading="lazy" />
+          <div class="cap">The Needle compass.</div>
+        </div>
+        <div class="shot">
+          <img src="../images/just-salah/compass-mat.webp" alt="Just Salah, Facing the Qibla" loading="lazy" />
+          <div class="cap">Facing the Qibla: the prayer mat lines up and the screen turns green.</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="next"><a href="../index.html#featured">All featured projects</a><a href="vuln-management.html">Next: Vulnerability Management &amp; STIG Compliance</a></div>
+  </div>
+</div>
+
+<footer class="site" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="links">
+      <a href="https://github.com/ZOrroryan" target="_blank" rel="noopener">github.com/ZOrroryan ↗</a>
+      <a href="https://www.linkedin.com/in/omar-ryan-64547a224/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="mailto:omarryan15@gmail.com">omarryan15@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../background.js"></script>
+</body>
+</html>

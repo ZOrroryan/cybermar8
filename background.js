@@ -1,7 +1,7 @@
-// Subtle matrix-style code rain, fixed behind all page content. Runs
+// Subtle matrix-style code rain behind the first screen of each page. Runs
 // regardless of prefers-reduced-motion (deliberate call for this site: the
 // effect is slow, low-opacity, and non-flashing) — still pauses when the
-// tab isn't visible to save CPU/battery.
+// tab isn't visible, or the rain is scrolled away, to save CPU/battery.
 (function () {
   var canvas = document.createElement('canvas');
   canvas.id = 'bg-canvas';
@@ -48,7 +48,7 @@
     if (!running) return;
     // Throttle to ~20fps — plenty smooth for this effect, much lighter on CPU.
     frame++;
-    if (frame % 3 === 0) draw();
+    if (frame % 3 === 0 && window.scrollY < canvas.height) draw();
     requestAnimationFrame(loop);
   }
 

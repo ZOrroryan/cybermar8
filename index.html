@@ -8,243 +8,272 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml" />
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<meta property="og:title" content="Omar Ryan — Cybersecurity Portfolio" />
+<meta property="og:description" content="Security operations, network security, vulnerability management, cloud security, and application security work by Omar Ryan." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://cybermar8.com/" />
+<meta property="og:image" content="https://cybermar8.com/images/home/share.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
 <header class="site">
   <div class="wrap">
-    <div class="brand"><img class="brand-icon" src="logo.svg" alt="" />cyber<span>mar8</span></div>
-    <nav class="site-nav">
-      <a href="#featured">Featured</a>
-      <a href="#security-operations">Categories</a>
+    <a class="brand" href="index.html"><img class="brand-icon" src="logo.svg" alt="" />cyber<b>mar8</b></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#featured">Work</a>
+      <a class="wide" href="#all">By discipline</a>
+      <a href="#contact">Contact</a>
       <a href="https://github.com/ZOrroryan" target="_blank" rel="noopener">GitHub ↗</a>
     </nav>
   </div>
 </header>
 
+<main>
 <section class="hero">
   <div class="wrap">
-    <div class="kicker">Omar Ryan · Portfolio</div>
-    <h1>Cybersecurity work, built hands-on.</h1>
-    <p class="lede">
+    <div>
+      <p class="who">Omar Ryan</p>
+      <h1>Cybersecurity work, built hands-on.</h1>
+      <p class="lede">
       A cybersecurity professional with hands-on experience across security operations,
       network security, vulnerability management, cloud security, and application security —
       demonstrated through personal lab environments and self-built applications, not
       production enterprise deployments.
     </p>
-    <div class="disciplines">
-      <span class="tag accent">Security Operations</span>
-      <span class="tag accent">Network Security</span>
-      <span class="tag accent">Detection</span>
-      <span class="tag accent">Vulnerability Management</span>
-      <span class="tag accent">Cloud Security</span>
-      <span class="tag accent">Application Security</span>
-      <span class="tag accent">Software Development</span>
+      <div class="cta">
+        <a class="btn primary" href="#featured">View featured work</a>
+        <a class="btn" href="https://github.com/ZOrroryan" target="_blank" rel="noopener">Browse GitHub repos</a>
+      </div>
     </div>
-    <div class="cta">
-      <a class="btn primary" href="#featured">View featured work</a>
-      <a class="btn ghost" href="https://github.com/ZOrroryan" target="_blank" rel="noopener">Browse GitHub repos</a>
-    </div>
+    <figure>
+      <img src="images/home/rack.webp" width="657" height="879" alt="Physical Cisco rack: router, ASA firewall, and switches, with two laptops open on top" />
+      <figcaption>The home lab rack: Catalyst 2960X and 3550 switches, with the ASA5506-X below.</figcaption>
+    </figure>
   </div>
 </section>
 
-<section id="featured" style="padding: 20px 0 0;">
+<section id="featured">
   <div class="wrap">
     <h2 class="section-title">Featured projects</h2>
     <div class="featured-grid">
 
-      <a class="featured-card" href="projects/home-lab.html" style="color: inherit;">
-        <div class="thumb"><img src="images/home-lab/rack-build.png" alt="Physical Cisco rack: router, ASA firewall, and switches" /></div>
+      <article class="panel homelab">
+        <div class="media"><img src="images/home/overview.webp" alt="Home lab desk with four screens of terminal sessions and the network rack beneath" loading="lazy" /></div>
         <div class="body">
-          <div class="num">01 · Security Operations / Network Security</div>
-          <h3>Cybersecurity Home Lab</h3>
+          <h3><a href="projects/home-lab.html">Cybersecurity Home Lab</a></h3>
           <p>A physical Cisco network — router, ASA firewall, L3/L2 switching — with SPAN-mirrored traffic feeding Security Onion (Suricata + Zeek) and Splunk Enterprise for centralized investigation.</p>
-          <div class="tags">
-            <span class="tag">Cisco IOS/ASA</span><span class="tag">VLANs</span><span class="tag">Suricata</span><span class="tag">Zeek</span><span class="tag">Splunk</span>
-          </div>
-          <div class="links"><span>View writeup →</span></div>
+          <div class="tags"><span class="tag">Cisco IOS/ASA</span><span class="tag">VLANs</span><span class="tag">Suricata</span><span class="tag">Zeek</span><span class="tag">Splunk</span></div>
+          <div class="links"><a href="projects/home-lab.html" tabindex="-1" aria-hidden="true">Read the writeup</a></div>
         </div>
-      </a>
+      </article>
 
-      <a class="featured-card" href="projects/azure-honeypot.html" style="color: inherit;">
-        <div class="thumb"><img src="images/azure-honeypot/attack-map.png" alt="Microsoft Sentinel workbook mapping honeypot attack origins" /></div>
+      <article class="panel azure">
+        <div class="media"><img src="images/home/attack-map.webp" alt="Microsoft Sentinel workbook mapping honeypot attack origins" loading="lazy" /></div>
         <div class="body">
-          <div class="num">02 · Security Operations / Cloud Security</div>
-          <h3>Azure Honeypot / Sentinel SIEM Lab</h3>
+          <h3><a href="projects/azure-honeypot.html">Azure Honeypot / Sentinel SIEM Lab</a></h3>
           <p>An intentionally exposed Windows VM in Azure, capturing brute-force RDP attempts and analyzing them with Microsoft Sentinel, KQL, and GeoIP-enriched attack mapping.</p>
-          <div class="tags">
-            <span class="tag">Azure</span><span class="tag">Microsoft Sentinel</span><span class="tag">KQL</span><span class="tag">GeoIP</span>
-          </div>
-          <div class="links"><span>View writeup →</span></div>
+          <div class="tags"><span class="tag">Azure</span><span class="tag">Microsoft Sentinel</span><span class="tag">KQL</span><span class="tag">GeoIP</span></div>
+          <div class="links"><a href="projects/azure-honeypot.html" tabindex="-1" aria-hidden="true">Read the writeup</a></div>
         </div>
-      </a>
+      </article>
 
-      <a class="featured-card" href="projects/ramoaim.html" style="color: inherit;">
-        <div class="thumb"><img src="images/ramoaim/landing.png" alt="RamoAim landing page" /></div>
+      <article class="panel salah">
         <div class="body">
-          <div class="num">03 · Application Security &amp; Development</div>
-          <h3>RamoAim</h3>
-          <p>A full-stack web game with hand-rolled scrypt/HMAC session auth, optional email-based 2FA, 57 serverless functions, and Stripe-gated cosmetics — live in production on Netlify.</p>
-          <div class="tags">
-            <span class="tag">Netlify Functions</span><span class="tag">Auth</span><span class="tag">2FA</span><span class="tag">Stripe</span>
-          </div>
-          <div class="links"><span>View writeup →</span> <span class="tag">Live demo</span></div>
+          <img class="app-icon" src="images/just-salah/icon.svg" alt="" />
+          <h3><a href="projects/just-salah.html">Just Salah</a></h3>
+          <p>A free prayer app for iPhone and Android: prayer times, a Qibla compass and the athan. No ads, no accounts, no tracking, and no server behind it. In testing now, ahead of its App Store and Google Play release.</p>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Privacy by design</span><span class="tag">GitHub Actions</span></div>
+          <div class="links"><a href="projects/just-salah.html" tabindex="-1" aria-hidden="true">Read the writeup</a><a href="https://prayer.cybermar8.com" target="_blank" rel="noopener">App website ↗</a></div>
         </div>
-      </a>
+        <div class="phones">
+          <img src="images/just-salah/tiles.webp" alt="Just Salah home screen in pink, with a tile for each prayer" loading="lazy" />
+          <img src="images/just-salah/compass-arches.webp" alt="Qibla compass showing the Kaaba through green arches, with the words You are facing the Qibla" loading="lazy" />
+          <img src="images/just-salah/poster.webp" alt="Just Salah home screen with a neon sunset behind a mosque" loading="lazy" />
+        </div>
+      </article>
 
-      <a class="featured-card" href="projects/ilmquest.html" style="color: inherit;">
-        <div class="thumb" style="background:#0a0e12;">
-          <img src="images/ilmquest/home.png" alt="IlmQuest home screen on a physical test device" style="object-fit: contain;" />
-        </div>
+      <article class="panel vuln">
+        <div class="media"><img src="images/home/scan-trend.webp" alt="Vulnerability count trend across four Tenable scans" loading="lazy" /></div>
         <div class="body">
-          <div class="num">04 · Application Security &amp; Development</div>
-          <h3>IlmQuest</h3>
-          <p>A Flutter/Firebase mobile app with real accounts, 2FA, and a Firestore-backed content/game layer — in active development, not yet publicly released.</p>
-          <div class="tags">
-            <span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Firebase</span><span class="tag">Firestore</span><span class="tag">Cloud Functions</span>
-          </div>
-          <div class="links"><span>View writeup →</span></div>
-        </div>
-      </a>
-
-      <a class="featured-card" href="projects/vuln-management.html" style="color: inherit;">
-        <div class="thumb"><img src="images/vuln-mgmt/scan-trend.png" alt="Vulnerability count trend across four Tenable scans" /></div>
-        <div class="body">
-          <div class="num">05 · Vulnerability Management</div>
-          <h3>Vulnerability Management &amp; STIG Compliance</h3>
+          <h3><a href="projects/vuln-management.html">Vulnerability Management &amp; STIG Compliance</a></h3>
           <p>A Tenable-driven vulnerability management cycle on an Azure Windows VM: baseline scan, DISA/STIG compliance checks, simulated regressions, remediation, and re-validation.</p>
-          <div class="tags">
-            <span class="tag">Tenable</span><span class="tag">Azure</span><span class="tag">DISA/STIG</span>
+          <div class="tags"><span class="tag">Tenable</span><span class="tag">Azure</span><span class="tag">DISA/STIG</span></div>
+          <div class="links"><a href="projects/vuln-management.html" tabindex="-1" aria-hidden="true">Read the writeup</a></div>
+        </div>
+      </article>
+
+      <article class="panel ramoaim">
+        <div class="media"><img src="images/home/ramoaim.webp" alt="RamoAim landing page" loading="lazy" /></div>
+        <div class="body">
+          <h3><a href="projects/ramoaim.html">RamoAim</a></h3>
+          <p>A full-stack web game with hand-rolled scrypt/HMAC session auth, optional email-based 2FA, 57 serverless functions, and Stripe-gated cosmetics — live in production on Netlify.</p>
+          <div class="tags"><span class="tag">Netlify Functions</span><span class="tag">Auth</span><span class="tag">2FA</span><span class="tag">Stripe</span></div>
+          <div class="links"><a href="projects/ramoaim.html" tabindex="-1" aria-hidden="true">Read the writeup</a><a href="https://ram-aim.cybermar8.com" target="_blank" rel="noopener">Live demo ↗</a></div>
+        </div>
+      </article>
+
+      <article class="panel ilmquest">
+        <div class="media"><img src="images/home/ilmquest.webp" alt="IlmQuest home screen on a physical test device" loading="lazy" /></div>
+        <div class="body">
+          <h3><a href="projects/ilmquest.html">IlmQuest</a></h3>
+          <p>A Flutter/Firebase mobile app with real accounts, 2FA, and a Firestore-backed content/game layer — in active development, not yet publicly released.</p>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Firebase</span><span class="tag">Firestore</span><span class="tag">Cloud Functions</span></div>
+          <div class="links"><a href="projects/ilmquest.html" tabindex="-1" aria-hidden="true">Read the writeup</a></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="all" id="all">
+  <div class="wrap"><h2 class="section-title">All work by discipline</h2></div>
+
+  <section class="category" id="security-operations">
+    <div class="wrap">
+      <div>
+        <h3>Security Operations</h3>
+        <p class="category-desc">Detection engineering and log-driven investigation, from traffic capture through SIEM correlation.</p>
+        <p class="featured-ref">Featured above: <a href="projects/home-lab.html">Cybersecurity Home Lab</a>, <a href="projects/azure-honeypot.html">Azure Honeypot / Sentinel</a></p>
+      </div>
+      <div class="rows">
+        <article class="row">
+          <div class="thumb"><img src="images/home/email-threat.webp" alt="Terminal output showing phishing detection alerts" loading="lazy" /></div>
+          <div>
+            <h4>Email Threat Detector</h4>
+            <div class="skill">Phishing detection &amp; classification</div>
+            <p>A Python phishing-detection tool using TF-IDF vectorization and logistic regression (scikit-learn) to classify emails as phishing vs. safe, built and run inside a Kali Linux VM.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Kali Linux</span></div>
+            <div class="repo"><a href="https://github.com/ZOrroryan/email-threat-detector" target="_blank" rel="noopener">github.com/ZOrroryan/email-threat-detector ↗</a></div>
           </div>
-          <div class="links"><span>View writeup →</span></div>
-        </div>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<section class="category" id="security-operations">
-  <div class="wrap">
-    <h2>Security Operations</h2>
-    <p class="category-desc">Detection engineering and log-driven investigation, from traffic capture through SIEM correlation.</p>
-    <p class="featured-ref">Featured above: <a href="projects/home-lab.html">Cybersecurity Home Lab</a>, <a href="projects/azure-honeypot.html">Azure Honeypot / Sentinel</a></p>
-    <div class="project-grid">
-      <div class="project-card">
-        <div class="thumb"><img src="images/email-threat/detection-run.jpg" alt="Terminal output showing phishing detection alerts" /></div>
-        <div class="card-body">
-          <h4>Email Threat Detector</h4>
-          <div class="skill">Phishing detection &amp; classification</div>
-          <p>A Python phishing-detection tool using TF-IDF vectorization and logistic regression (scikit-learn) to classify emails as phishing vs. safe, built and run inside a Kali Linux VM.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Kali Linux</span></div>
-          <a class="repo-link" href="https://github.com/ZOrroryan/email-threat-detector" target="_blank" rel="noopener">github.com/ZOrroryan/email-threat-detector ↗</a>
-        </div>
+        </article>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="category" id="vulnerability-management">
-  <div class="wrap">
-    <h2>Vulnerability Management</h2>
-    <p class="category-desc">Scanning, compliance validation, remediation, and re-testing against DISA/STIG benchmarks.</p>
-    <p class="featured-ref">Featured above: <a href="projects/vuln-management.html">Vulnerability Management &amp; STIG Compliance</a></p>
-  </div>
-</section>
+  <section class="category" id="vulnerability-management">
+    <div class="wrap">
+      <div>
+        <h3>Vulnerability Management</h3>
+        <p class="category-desc">Scanning, compliance validation, remediation, and re-testing against DISA/STIG benchmarks.</p>
 
-<section class="category" id="network-security">
-  <div class="wrap">
-    <h2>Network Security</h2>
-    <p class="category-desc">Routing, firewalling, VLAN segmentation, and directory-services infrastructure.</p>
-    <p class="featured-ref">Featured above: <a href="projects/home-lab.html">Cybersecurity Home Lab</a></p>
-    <div class="project-grid">
-      <div class="project-card">
-        <div class="thumb"><img src="images/ad-lab/users-created.jpg" alt="Active Directory Users OU showing accounts created by script" /></div>
-        <div class="card-body">
-          <h4>Active Directory Home Lab</h4>
-          <div class="skill">AD deployment &amp; PowerShell automation</div>
-          <p>Windows Server 2019 domain controller + client in VirtualBox, with a custom domain, DHCP/NAT routing, and bulk provisioning of 10,000 AD user accounts via PowerShell.</p>
-          <div class="tags"><span class="tag">Windows Server</span><span class="tag">Active Directory</span><span class="tag">PowerShell</span></div>
-          <a class="repo-link" href="https://github.com/ZOrroryan/Home-Lab-Running-Active-Directory" target="_blank" rel="noopener">github.com/ZOrroryan/Home-Lab-Running-Active-Directory ↗</a>
-        </div>
+      </div>
+      <div class="rows">
+        <article class="row">
+          <div class="thumb"><img src="images/home/scan-trend.webp" alt="Vulnerability count trend across four Tenable scans" loading="lazy" /></div>
+          <div>
+            <h4>Vulnerability Management &amp; STIG Compliance</h4>
+            <p>Four Tenable scans of an Azure Windows VM took the total from 50 findings to 19, and criticals to zero.</p>
+            <div class="repo"><a href="projects/vuln-management.html">Read the writeup</a><a href="https://github.com/ZOrroryan/Vulnerability-Management-and-Threat-Hunting-Projects" target="_blank" rel="noopener">GitHub repo ↗</a></div>
+          </div>
+        </article>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="category" id="application-security">
-  <div class="wrap">
-    <h2>Application Security &amp; Development</h2>
-    <p class="category-desc">Building the software, not just securing someone else's — auth, payments, and data layers written from scratch.</p>
-    <p class="featured-ref">Featured above: <a href="projects/ramoaim.html">RamoAim</a>, <a href="projects/ilmquest.html">IlmQuest</a></p>
-    <div class="project-grid">
-      <div class="project-card">
-        <div class="thumb"><img src="images/typeforge/dashboard.png" alt="TypeForge level dashboard" /></div>
-        <div class="card-body">
-          <h4>TypeForge</h4>
-          <div class="skill">Frontend development &amp; CI/CD</div>
-          <p>A progressive touch-typing curriculum — level-gated lessons, a hand-placement guide, and a live finger-coded virtual keyboard. Vanilla HTML/CSS/JS, deployed with GitHub → Netlify continuous deployment.</p>
-          <div class="tags"><span class="tag">JavaScript</span><span class="tag">Netlify</span><span class="tag">CI/CD</span></div>
-          <a class="repo-link" href="https://github.com/ZOrroryan/typingwithramo" target="_blank" rel="noopener">github.com/ZOrroryan/typingwithramo ↗</a>
-        </div>
+  <section class="category" id="network-security">
+    <div class="wrap">
+      <div>
+        <h3>Network Security</h3>
+        <p class="category-desc">Routing, firewalling, VLAN segmentation, and directory-services infrastructure.</p>
+        <p class="featured-ref">Featured above: <a href="projects/home-lab.html">Cybersecurity Home Lab</a></p>
       </div>
-      <div class="project-card">
-        <div class="card-body">
-          <h4>Atelier</h4>
-          <div class="skill">Full-stack architecture &amp; database security</div>
-          <p>A contact-only art marketplace for independent artists — no payments or checkout by design. Next.js Server Actions over Supabase Postgres, with hand-written Row-Level Security policies scoping every table to public/owner/admin access, plus Supabase Auth and image storage.</p>
-          <div class="tags"><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">PostgreSQL RLS</span><span class="tag">Netlify</span></div>
-          <a class="repo-link" href="https://github.com/ZOrroryan/art-marketplace" target="_blank" rel="noopener">github.com/ZOrroryan/art-marketplace ↗</a>
-          · <a class="repo-link" href="https://atelier-art-marketplace.netlify.app" target="_blank" rel="noopener">Live demo ↗</a>
-        </div>
+      <div class="rows">
+        <article class="row">
+          <div class="thumb"><img src="images/home/ad-lab.webp" alt="Active Directory Users OU showing accounts created by script" loading="lazy" /></div>
+          <div>
+            <h4>Active Directory Home Lab</h4>
+            <div class="skill">AD deployment &amp; PowerShell automation</div>
+            <p>Windows Server 2019 domain controller + client in VirtualBox, with a custom domain, DHCP/NAT routing, and bulk provisioning of 10,000 AD user accounts via PowerShell.</p>
+            <div class="tags"><span class="tag">Windows Server</span><span class="tag">Active Directory</span><span class="tag">PowerShell</span></div>
+            <div class="repo"><a href="https://github.com/ZOrroryan/Home-Lab-Running-Active-Directory" target="_blank" rel="noopener">github.com/ZOrroryan/Home-Lab-Running-Active-Directory ↗</a></div>
+          </div>
+        </article>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="category" id="systems-infrastructure">
-  <div class="wrap">
-    <h2>Systems &amp; Infrastructure</h2>
-    <p class="category-desc">Endpoint administration and hardware-level troubleshooting.</p>
-    <p class="featured-ref">Featured above: <a href="projects/home-lab.html">Cybersecurity Home Lab</a> (Raspberry Pi infra nodes)</p>
-    <div class="project-grid">
-      <div class="project-card">
-        <div class="thumb"><img src="images/ad-lab/users-created.jpg" alt="Active Directory Users OU showing accounts created by script" /></div>
-        <div class="card-body">
-          <h4>Active Directory Home Lab</h4>
-          <div class="skill">Windows Server administration</div>
-          <p>Same lab as above, from the systems-administration angle: DC provisioning, DHCP scope design, and domain-login verification testing.</p>
-          <div class="tags"><span class="tag">Windows Server</span><span class="tag">DHCP/NAT</span></div>
-          <a class="repo-link" href="https://github.com/ZOrroryan/Home-Lab-Running-Active-Directory" target="_blank" rel="noopener">github.com/ZOrroryan/Home-Lab-Running-Active-Directory ↗</a>
-        </div>
+  <section class="category" id="application-security">
+    <div class="wrap">
+      <div>
+        <h3>Application Security &amp; Development</h3>
+        <p class="category-desc">Building the software, not just securing someone else's — auth, payments, and data layers written from scratch.</p>
+        <p class="featured-ref">Featured above: <a href="projects/just-salah.html">Just Salah</a>, <a href="projects/ramoaim.html">RamoAim</a>, <a href="projects/ilmquest.html">IlmQuest</a></p>
       </div>
-      <div class="project-card">
-        <div class="card-body">
-          <h4>TPM 2.0 / Windows 11 Upgrade</h4>
-          <div class="skill">Hardware troubleshooting &amp; compliance</div>
-          <p>Diagnosed a missing TPM 2.0 chip, physically installed a TPM module, and enabled it in BIOS to meet Windows 11's security requirements ahead of Windows 10 end-of-service. Repo has no screenshots — see the linked video walkthrough.</p>
-          <div class="tags"><span class="tag">BIOS/TPM</span><span class="tag">Windows 11</span></div>
-          <a class="repo-link" href="https://github.com/ZOrroryan/TPM2-Installation-Windows11" target="_blank" rel="noopener">github.com/ZOrroryan/TPM2-Installation-Windows11 ↗</a>
-        </div>
-      </div>
-      <div class="project-card">
-        <div class="thumb"><img src="images/python-game/gameplay.png" alt="Python Green Light Game gameplay" /></div>
-        <div class="card-body">
-          <h4>Python_Game</h4>
-          <div class="skill">General programming sample</div>
-          <p>A reaction-time "green light" game built with Python's Tkinter — a general GUI/event-driven programming sample, not a security project.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">Tkinter</span></div>
-          <a class="repo-link" href="https://github.com/ZOrroryan/Python_Game" target="_blank" rel="noopener">github.com/ZOrroryan/Python_Game ↗</a>
-        </div>
+      <div class="rows">
+        <article class="row">
+          <div class="thumb"><img src="images/home/typeforge.webp" alt="TypeForge level dashboard" loading="lazy" /></div>
+          <div>
+            <h4>TypeForge</h4>
+            <div class="skill">Frontend development &amp; CI/CD</div>
+            <p>A progressive touch-typing curriculum — level-gated lessons, a hand-placement guide, and a live finger-coded virtual keyboard. Vanilla HTML/CSS/JS, deployed with GitHub → Netlify continuous deployment.</p>
+            <div class="tags"><span class="tag">JavaScript</span><span class="tag">Netlify</span><span class="tag">CI/CD</span></div>
+            <div class="repo"><a href="https://github.com/ZOrroryan/typingwithramo" target="_blank" rel="noopener">github.com/ZOrroryan/typingwithramo ↗</a></div>
+          </div>
+        </article>
+        <article class="row no-thumb">
+          <div>
+            <h4>Atelier</h4>
+            <div class="skill">Full-stack architecture &amp; database security</div>
+            <p>A contact-only art marketplace for independent artists — no payments or checkout by design. Next.js Server Actions over Supabase Postgres, with hand-written Row-Level Security policies scoping every table to public/owner/admin access, plus Supabase Auth and image storage.</p>
+            <div class="tags"><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">PostgreSQL RLS</span><span class="tag">Netlify</span></div>
+            <div class="repo"><a href="https://github.com/ZOrroryan/art-marketplace" target="_blank" rel="noopener">github.com/ZOrroryan/art-marketplace ↗</a><a href="https://atelier-art-marketplace.netlify.app" target="_blank" rel="noopener">Live demo ↗</a></div>
+          </div>
+        </article>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<footer class="site">
+  <section class="category" id="systems-infrastructure">
+    <div class="wrap">
+      <div>
+        <h3>Systems &amp; Infrastructure</h3>
+        <p class="category-desc">Endpoint administration and hardware-level troubleshooting.</p>
+        <p class="featured-ref">Featured above: <a href="projects/home-lab.html">Cybersecurity Home Lab</a> (Raspberry Pi infra nodes)</p>
+      </div>
+      <div class="rows">
+        <article class="row">
+          <div class="thumb"><img src="images/home/ad-lab.webp" alt="Active Directory Users OU showing accounts created by script" loading="lazy" /></div>
+          <div>
+            <h4>Active Directory Home Lab</h4>
+            <div class="skill">Windows Server administration</div>
+            <p>Same lab as above, from the systems-administration angle: DC provisioning, DHCP scope design, and domain-login verification testing.</p>
+            <div class="tags"><span class="tag">Windows Server</span><span class="tag">DHCP/NAT</span></div>
+            <div class="repo"><a href="https://github.com/ZOrroryan/Home-Lab-Running-Active-Directory" target="_blank" rel="noopener">github.com/ZOrroryan/Home-Lab-Running-Active-Directory ↗</a></div>
+          </div>
+        </article>
+        <article class="row no-thumb">
+          <div>
+            <h4>TPM 2.0 / Windows 11 Upgrade</h4>
+            <div class="skill">Hardware troubleshooting &amp; compliance</div>
+            <p>Diagnosed a missing TPM 2.0 chip, physically installed a TPM module, and enabled it in BIOS to meet Windows 11's security requirements ahead of Windows 10 end-of-service. Repo has no screenshots — see the linked video walkthrough.</p>
+            <div class="tags"><span class="tag">BIOS/TPM</span><span class="tag">Windows 11</span></div>
+            <div class="repo"><a href="https://github.com/ZOrroryan/TPM2-Installation-Windows11" target="_blank" rel="noopener">github.com/ZOrroryan/TPM2-Installation-Windows11 ↗</a></div>
+          </div>
+        </article>
+        <article class="row">
+          <div class="thumb"><img src="images/home/python-game.webp" alt="Python Green Light Game gameplay" loading="lazy" /></div>
+          <div>
+            <h4>Python_Game</h4>
+            <div class="skill">General programming sample</div>
+            <p>A reaction-time "green light" game built with Python's Tkinter — a general GUI/event-driven programming sample, not a security project.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Tkinter</span></div>
+            <div class="repo"><a href="https://github.com/ZOrroryan/Python_Game" target="_blank" rel="noopener">github.com/ZOrroryan/Python_Game ↗</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</section>
+</main>
+
+<footer class="site" id="contact">
   <div class="wrap">
-    <div>Every project here has a deeper technical writeup on GitHub — configs, code, and full documentation live there, not just on this page.</div>
+    <h2>Contact</h2>
+    <p>Most projects here have a deeper technical writeup on GitHub — configs, code, and full documentation live there, not just on this page.</p>
     <div class="links">
       <a href="https://github.com/ZOrroryan" target="_blank" rel="noopener">github.com/ZOrroryan ↗</a>
       <a href="https://www.linkedin.com/in/omar-ryan-64547a224/" target="_blank" rel="noopener">LinkedIn ↗</a>

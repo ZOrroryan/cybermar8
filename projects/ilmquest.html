@@ -13,9 +13,10 @@
 
 <header class="site">
   <div class="wrap">
-    <div class="brand"><img class="brand-icon" src="../logo.svg" alt="" />cyber<span>mar8</span></div>
-    <nav class="site-nav">
-      <a href="../index.html">Home</a>
+    <a class="brand" href="../index.html"><img class="brand-icon" src="../logo.svg" alt="" />cyber<b>mar8</b></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../index.html#featured">Work</a>
+      <a href="#contact">Contact</a>
       <a href="https://github.com/ZOrroryan/islamic_learning_app" target="_blank" rel="noopener">GitHub ↗</a>
     </nav>
   </div>
@@ -23,7 +24,7 @@
 
 <section class="detail-hero">
   <div class="wrap">
-    <a class="back" href="../index.html#featured">← Featured projects</a>
+    <a class="back" href="../index.html#featured">Featured projects</a>
     <h1>IlmQuest</h1>
     <p class="summary">
       A Flutter mobile app for Islamic learning — real accounts, 2FA, live multiplayer game modes, and a
@@ -36,7 +37,7 @@
       <span class="tag accent">Firestore</span><span class="tag accent">Cloud Functions</span>
     </div>
     <div class="meta-links">
-      <a href="https://github.com/ZOrroryan/islamic_learning_app" target="_blank" rel="noopener">Full repo &amp; docs →</a>
+      <a class="btn primary" href="https://github.com/ZOrroryan/islamic_learning_app" target="_blank" rel="noopener">Full repo &amp; docs ↗</a>
     </div>
   </div>
 </section>
@@ -72,35 +73,35 @@
 
     <section>
       <h2>Content pipeline</h2>
-      <p>Trivia content moves through a reviewed pipeline: draft CSVs → a deterministic build script → a versioned <code style="font-family: var(--mono); color: var(--accent-2);">question_bank_data.json</code> → seeded into Firestore via an Admin-SDK-only script. Every question carries a <code style="font-family: var(--mono); color: var(--accent-2);">verified</code> flag, and the UI visibly marks content pending scholarly review rather than presenting it as equivalent to reviewed material.</p>
+      <p>Trivia content moves through a reviewed pipeline: draft CSVs → a deterministic build script → a versioned <code>question_bank_data.json</code> → seeded into Firestore via an Admin-SDK-only script. Every question carries a <code>verified</code> flag, and the UI visibly marks content pending scholarly review rather than presenting it as equivalent to reviewed material.</p>
     </section>
 
     <section>
       <h2>Screenshots</h2>
       <p style="margin-bottom:16px;">Captured directly off a physical test device against the live Firebase backend — not a mockup.</p>
-      <div class="shot-grid">
+      <div class="shot-grid phones-grid">
         <div class="shot">
-          <img src="../images/ilmquest/home.png" alt="IlmQuest home screen: daily streak, trivia, and prayer reminder" />
+          <a href="../images/ilmquest/home.png"><img src="../images/ilmquest/home.png" alt="IlmQuest home screen: daily streak, trivia, and prayer reminder" loading="lazy" /></a>
           <div class="cap">Home — daily streak, next best actions, daily verse.</div>
         </div>
         <div class="shot">
-          <img src="../images/ilmquest/play.png" alt="IlmQuest play modes list" />
+          <a href="../images/ilmquest/play.png"><img src="../images/ilmquest/play.png" alt="IlmQuest play modes list" loading="lazy" /></a>
           <div class="cap">Play — ranked, Team Rush, Family Team, and solo modes.</div>
         </div>
         <div class="shot">
-          <img src="../images/ilmquest/learn.png" alt="IlmQuest learn screen with Quranic Arabic, Seerah, and Fiqh tracks" />
+          <a href="../images/ilmquest/learn.png"><img src="../images/ilmquest/learn.png" alt="IlmQuest learn screen with Quranic Arabic, Seerah, and Fiqh tracks" loading="lazy" /></a>
           <div class="cap">Learn — the Quranic Arabic / Seerah / Fiqh tracks from the content pipeline above.</div>
         </div>
         <div class="shot">
-          <img src="../images/ilmquest/quran.png" alt="IlmQuest Quran practice modes" />
+          <a href="../images/ilmquest/quran.png"><img src="../images/ilmquest/quran.png" alt="IlmQuest Quran practice modes" loading="lazy" /></a>
           <div class="cap">Quran — memorization and practice modes.</div>
         </div>
         <div class="shot">
-          <img src="../images/ilmquest/prayer.png" alt="IlmQuest prayer times screen" />
+          <a href="../images/ilmquest/prayer.png"><img src="../images/ilmquest/prayer.png" alt="IlmQuest prayer times screen" loading="lazy" /></a>
           <div class="cap">Prayer times, calculated from device location.</div>
         </div>
         <div class="shot">
-          <img src="../images/ilmquest/qibla.png" alt="IlmQuest Qibla compass showing bearing" />
+          <a href="../images/ilmquest/qibla.png"><img src="../images/ilmquest/qibla.png" alt="IlmQuest Qibla compass showing bearing" loading="lazy" /></a>
           <div class="cap">The Qibla compass — the magnetic-declination fix in action.</div>
         </div>
       </div>
@@ -115,14 +116,17 @@
       </div>
     </section>
 
+    <div class="next"><a href="../index.html#featured">All featured projects</a><a href="home-lab.html">Next: Cybersecurity Home Lab</a></div>
   </div>
 </div>
 
-<footer class="site">
+<footer class="site" id="contact">
   <div class="wrap">
-    <div><a href="../index.html">← Back to cybermar8.com</a></div>
+    <h2>Contact</h2>
     <div class="links">
       <a href="https://github.com/ZOrroryan" target="_blank" rel="noopener">github.com/ZOrroryan ↗</a>
+      <a href="https://www.linkedin.com/in/omar-ryan-64547a224/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="mailto:omarryan15@gmail.com">omarryan15@gmail.com</a>
     </div>
   </div>
 </footer>

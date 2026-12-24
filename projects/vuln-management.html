@@ -13,9 +13,10 @@
 
 <header class="site">
   <div class="wrap">
-    <div class="brand"><img class="brand-icon" src="../logo.svg" alt="" />cyber<span>mar8</span></div>
-    <nav class="site-nav">
-      <a href="../index.html">Home</a>
+    <a class="brand" href="../index.html"><img class="brand-icon" src="../logo.svg" alt="" />cyber<b>mar8</b></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../index.html#featured">Work</a>
+      <a href="#contact">Contact</a>
       <a href="https://github.com/ZOrroryan/Vulnerability-Management-and-Threat-Hunting-Projects" target="_blank" rel="noopener">GitHub ↗</a>
     </nav>
   </div>
@@ -23,7 +24,7 @@
 
 <section class="detail-hero">
   <div class="wrap">
-    <a class="back" href="../index.html#featured">← Featured projects</a>
+    <a class="back" href="../index.html#featured">Featured projects</a>
     <h1>Vulnerability Management &amp; STIG Compliance</h1>
     <p class="summary">
       A full vulnerability-management cycle on an Azure-hosted Windows VM using Tenable: baseline scan,
@@ -35,7 +36,7 @@
       <span class="tag accent">DISA / STIG</span><span class="tag accent">Remediation</span>
     </div>
     <div class="meta-links">
-      <a href="https://github.com/ZOrroryan/Vulnerability-Management-and-Threat-Hunting-Projects" target="_blank" rel="noopener">Full repo &amp; docs →</a>
+      <a class="btn primary" href="https://github.com/ZOrroryan/Vulnerability-Management-and-Threat-Hunting-Projects" target="_blank" rel="noopener">Full repo &amp; docs ↗</a>
     </div>
   </div>
 </section>
@@ -47,7 +48,7 @@
       <h2>Setup</h2>
       <p>A Windows VM in Azure, scanned with a credentialed Tenable scan targeting general vulnerabilities plus the DISA Windows 10 STIG v3r2 benchmark.</p>
       <div class="shot">
-        <img src="../images/vuln-mgmt/scan-config.png" alt="Tenable scan configuration with DISA Windows 10 STIG v3r2" />
+        <a href="../images/vuln-mgmt/scan-config.png"><img src="../images/vuln-mgmt/scan-config.png" alt="Tenable scan configuration with DISA Windows 10 STIG v3r2" loading="lazy" /></a>
         <div class="cap">Credentialed scan configured against DISA Windows 10 STIG v3r2.</div>
       </div>
     </section>
@@ -61,7 +62,7 @@
         <div class="spec"><div class="k">WN10-SO-000010</div><div class="v">Disable Guest Account — initial pass, then intentionally broken</div></div>
       </div>
       <div class="shot" style="margin-top:16px;">
-        <img src="../images/vuln-mgmt/initial-scan.png" alt="Initial Tenable scan results by severity" />
+        <a href="../images/vuln-mgmt/initial-scan.png"><img src="../images/vuln-mgmt/initial-scan.png" alt="Initial Tenable scan results by severity" loading="lazy" /></a>
         <div class="cap">Initial scan: 1 Critical, 15 High, 31 Medium, 3 Low (50 total).</div>
       </div>
     </section>
@@ -79,7 +80,7 @@
       </table>
       <p style="margin-top:12px;">Scan 2's spike is the deprecated Firefox install; scan 3's drop follows removing it; scan 4's critical count hits zero after fully patching Windows.</p>
       <div class="shot" style="margin-top:16px; max-width: 480px;">
-        <img src="../images/vuln-mgmt/scan-trend.png" alt="Vulnerability severity trend chart across four scans" />
+        <a href="../images/vuln-mgmt/scan-trend.png"><img src="../images/vuln-mgmt/scan-trend.png" alt="Vulnerability severity trend chart across four scans" loading="lazy" /></a>
         <div class="cap">The full four-scan trend, charted by severity.</div>
       </div>
     </section>
@@ -87,19 +88,22 @@
     <section>
       <h2>Architecture</h2>
       <div class="shot" style="max-width: 480px;">
-        <img src="../images/vuln-mgmt/architecture.png" alt="Lab architecture: Azure VM, Tenable console, scan engine" />
+        <a href="../images/vuln-mgmt/architecture.png"><img src="../images/vuln-mgmt/architecture.png" alt="Lab architecture: Azure VM, Tenable console, scan engine" loading="lazy" /></a>
         <div class="cap">Azure VM target, Tenable cloud console, and scan engine.</div>
       </div>
     </section>
 
+    <div class="next"><a href="../index.html#featured">All featured projects</a><a href="ramoaim.html">Next: RamoAim</a></div>
   </div>
 </div>
 
-<footer class="site">
+<footer class="site" id="contact">
   <div class="wrap">
-    <div><a href="../index.html">← Back to cybermar8.com</a></div>
+    <h2>Contact</h2>
     <div class="links">
       <a href="https://github.com/ZOrroryan" target="_blank" rel="noopener">github.com/ZOrroryan ↗</a>
+      <a href="https://www.linkedin.com/in/omar-ryan-64547a224/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="mailto:omarryan15@gmail.com">omarryan15@gmail.com</a>
     </div>
   </div>
 </footer>
